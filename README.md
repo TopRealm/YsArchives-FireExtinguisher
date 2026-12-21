@@ -30,8 +30,10 @@ wfLoadExtension( 'YsArchives-FireExtinguisher' );
 | 补丁名 | 作用 |
 | --- | --- |
 | `headertabs-fallbackid-label` | 修正 Header Tabs 把 Parsoid 标题里的空 `mw:FallbackId` 锚点当成标签文字显示的问题 |
+| `headertabs-parsoid-section-tags` | 修正 Header Tabs 移除 Parsoid `<section>` 包装时在属性内的 `>` 处截断标签，导致属性内容泄露到标签页中的问题 |
 
-`headertabs-fallbackid-label` 依赖 [Extension:Header Tabs](https://www.mediawiki.org/wiki/Extension:Header_Tabs)；
+`headertabs-fallbackid-label` 与 `headertabs-parsoid-section-tags` 依赖
+[Extension:Header Tabs](https://www.mediawiki.org/wiki/Extension:Header_Tabs)；
 未安装该扩展时补丁不会产生任何效果。
 
 ## 工作原理

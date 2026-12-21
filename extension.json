@@ -34,6 +34,10 @@
 	"Hooks": {
 		"MediaWikiServices": "main"
 	},
+	"callback": [
+		"MediaWiki\\Extension\\YsArchivesFireExtinguisher\\Hooks",
+		"onRegistration"
+	],
 	"MessagesDirs": {
 		"YsArchivesFireExtinguisher": [
 			"i18n"
