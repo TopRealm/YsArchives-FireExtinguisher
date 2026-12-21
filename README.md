@@ -1,6 +1,6 @@
 # YsArchives-FireExtinguisher
 
-有兽档案馆灭火器（Y.S.A.F.E），用于补充、修复 MediaWiki 各项功能。
+有兽档案馆灭火器（Y.S.A.F.E.），用于补充、修复 MediaWiki 各项功能。
 
 本扩展是一个“占位符”扩展：它本身不包含任何实际的修复补丁，而是提供一套机制，
 用来在不直接修改 MediaWiki 核心、扩展、皮肤源代码的前提下，通过本扩展的补丁代码

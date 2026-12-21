@@ -5,7 +5,7 @@
 		]
 	},
 	"ysarchivesfireextinguisher-extensionname": "{{name}}",
-	"ysarchivesfireextinguisher-desc": "{{desc|name=Y.S.A.F.E|url=https://github.com/TopRealm/YsArchives-FireExtinguisher}}",
+	"ysarchivesfireextinguisher-desc": "{{desc|name=Y.S.A.F.E.|url=https://github.com/TopRealm/YsArchives-FireExtinguisher}}",
 	"ysarchivesfireextinguisher-config-enabled": "Description of the configuration setting {{msg-mw|YsArchivesFireExtinguisherEnabled}}.",
 	"ysarchivesfireextinguisher-config-disabled": "Description of the configuration setting {{msg-mw|YsArchivesFireExtinguisherDisabledPatches}}.",
 	"ysarchivesfireextinguisher-config-patches": "Description of the configuration setting {{msg-mw|YsArchivesFireExtinguisherPatches}}.",
