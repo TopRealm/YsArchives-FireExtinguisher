@@ -23,7 +23,16 @@
 wfLoadExtension( 'YsArchives-FireExtinguisher' );
 ```
 
-加载后，`src/Patch/` 目录下的补丁会自动启用；当前该目录为空，因此加载后不会有任何实际行为。
+加载后，`src/Patch/` 目录下的补丁会自动启用。
+
+## 现有补丁
+
+| 补丁名 | 作用 |
+| --- | --- |
+| `headertabs-fallbackid-label` | 修正 Header Tabs 把 Parsoid 标题里的空 `mw:FallbackId` 锚点当成标签文字显示的问题 |
+
+`headertabs-fallbackid-label` 依赖 [Extension:Header Tabs](https://www.mediawiki.org/wiki/Extension:Header_Tabs)；
+未安装该扩展时补丁不会产生任何效果。
 
 ## 工作原理
 
@@ -121,6 +130,16 @@ $wgYsArchivesFireExtinguisherPatches = [
 补丁按“已手动注册的补丁 → 自动发现的补丁（按类名排序）→ 配置的补丁（按配置顺序）”
 依次应用。补丁名称必须唯一，重复的名称会抛出 `InvalidArgumentException`。
 
+## 特殊页面
+
+`Special:Patches`（中文别名 `Special:补丁`）可供所有用户只读查看，展示本扩展提供的补丁状态：
+
+- **已启用的补丁**：已成功应用的补丁名称；
+- **未启用的补丁**：因配置被禁用而跳过的补丁名称或类名。
+
+当 `$wgYsArchivesFireExtinguisherEnabled` 为 `false` 时，页面会提示补丁已全局停用，
+并将所有已发现和配置的补丁列为未启用。
+
 ## 调试
 
 补丁注册表是一个服务，可用于查看补丁状态：
@@ -129,9 +148,11 @@ $wgYsArchivesFireExtinguisherPatches = [
 $registry = MediaWikiServices::getInstance()
 	->get( \MediaWiki\Extension\YsArchivesFireExtinguisher\PatchRegistry::SERVICE_NAME );
 
+$registry->isEnabled();             // 补丁是否全局启用
 $registry->getPatchNames();         // 已注册的补丁名称
 $registry->getAppliedPatchNames();  // 已应用的补丁名称
 $registry->getDisabledPatchNames(); // 因被禁用而跳过的补丁
+$registry->getPendingPatchNames();  // 尚未处理的补丁标识（例如全局停用时）
 ```
 
 ## 开发

@@ -187,6 +187,46 @@ final class PatchRegistry {
 	}
 
 	/**
+	 * Whether patches are applied at all, as controlled by {@see self::CONFIG_ENABLED}.
+	 *
+	 * @return bool
+	 */
+	public function isEnabled(): bool {
+		return $this->enabled;
+	}
+
+	/**
+	 * Identifiers of the patches that have not been processed by {@see self::apply()} yet.
+	 *
+	 * Before apply() runs, and while patches are disabled globally, this returns the
+	 * discovered and configured patches in processing order. Patches that are only known
+	 * by class name are not instantiated here, so their class names are returned.
+	 *
+	 * @return string[]
+	 */
+	public function getPendingPatchNames(): array {
+		$identifiers = [];
+		$seenClasses = $this->seenClasses;
+		foreach ( $this->pending as $entry ) {
+			if ( $entry instanceof Patch ) {
+				$class = $entry::class;
+				if ( isset( $seenClasses[$class] ) ) {
+					continue;
+				}
+				$seenClasses[$class] = true;
+				$identifiers[] = $entry->getName();
+			} elseif ( is_string( $entry ) ) {
+				if ( isset( $seenClasses[$entry] ) ) {
+					continue;
+				}
+				$seenClasses[$entry] = true;
+				$identifiers[] = $entry;
+			}
+		}
+		return $identifiers;
+	}
+
+	/**
 	 * Names of all registered patches, in registration order.
 	 *
 	 * Discovered and configured patches are only registered once {@see self::apply()} runs.

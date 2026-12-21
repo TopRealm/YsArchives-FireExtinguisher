@@ -18,6 +18,14 @@
 	"ServiceWiringFiles": [
 		"src/ServiceWiring.php"
 	],
+	"SpecialPages": {
+		"Patches": {
+			"class": "MediaWiki\\Extension\\YsArchivesFireExtinguisher\\Special\\SpecialPatches",
+			"services": [
+				"YsArchivesFireExtinguisher.PatchRegistry"
+			]
+		}
+	},
 	"HookHandlers": {
 		"main": {
 			"class": "MediaWiki\\Extension\\YsArchivesFireExtinguisher\\Hooks"
@@ -30,6 +38,9 @@
 		"YsArchivesFireExtinguisher": [
 			"i18n"
 		]
+	},
+	"ExtensionMessagesFiles": {
+		"YsArchivesFireExtinguisherAlias": "YsArchivesFireExtinguisher.alias.php"
 	},
 	"config": {
 		"YsArchivesFireExtinguisherEnabled": {

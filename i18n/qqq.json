@@ -8,5 +8,12 @@
 	"ysarchivesfireextinguisher-desc": "{{desc|name=Y.S.A.F.E|url=https://github.com/TopRealm/YsArchives-FireExtinguisher}}",
 	"ysarchivesfireextinguisher-config-enabled": "Description of the configuration setting {{msg-mw|YsArchivesFireExtinguisherEnabled}}.",
 	"ysarchivesfireextinguisher-config-disabled": "Description of the configuration setting {{msg-mw|YsArchivesFireExtinguisherDisabledPatches}}.",
-	"ysarchivesfireextinguisher-config-patches": "Description of the configuration setting {{msg-mw|YsArchivesFireExtinguisherPatches}}."
+	"ysarchivesfireextinguisher-config-patches": "Description of the configuration setting {{msg-mw|YsArchivesFireExtinguisherPatches}}.",
+	"ysarchivesfireextinguisher-patches": "Title of the special page that lists the patches of this extension.",
+	"ysarchivesfireextinguisher-patches-summary": "Summary shown at the top of [[Special:Patches]]. Mentions that the page is read-only and visible to all users.",
+	"ysarchivesfireextinguisher-patches-globally-disabled": "Notice shown on [[Special:Patches]] when $wgYsArchivesFireExtinguisherEnabled is false.",
+	"ysarchivesfireextinguisher-patches-enabled": "Heading of the list of enabled patches on [[Special:Patches]]. $1 is the number of entries.",
+	"ysarchivesfireextinguisher-patches-enabled-empty": "Shown on [[Special:Patches]] when there are no enabled patches.",
+	"ysarchivesfireextinguisher-patches-disabled": "Heading of the list of disabled patches on [[Special:Patches]]. $1 is the number of entries.",
+	"ysarchivesfireextinguisher-patches-disabled-empty": "Shown on [[Special:Patches]] when there are no disabled patches."
 }
