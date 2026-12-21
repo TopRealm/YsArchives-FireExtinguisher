@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"有兽档案馆"
+		]
+	},
+	"ysarchivesfireextinguisher-extensionname": "Y.S.A.F.E",
+	"ysarchivesfireextinguisher-desc": "Y.S.A.F.E supplements and repairs MediaWiki functionality",
+	"ysarchivesfireextinguisher-config-enabled": "Whether the patches provided by this extension are applied.",
+	"ysarchivesfireextinguisher-config-disabled": "Patches that are not applied. Every entry is either the name of a patch as returned by getName(), or the name of a patch class. A patch disabled by class name is never instantiated.",
+	"ysarchivesfireextinguisher-config-patches": "Additional patches to apply, on top of the patches that are enabled by default. Each entry is the name of a class implementing MediaWiki\\Extension\\YsArchivesFireExtinguisher\\Patch, or a ready-made instance of such a class."
+}

@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"有兽档案馆"
+		]
+	},
+	"ysarchivesfireextinguisher-extensionname": "有兽档案馆灭火器",
+	"ysarchivesfireextinguisher-desc": "有兽档案馆灭火器，用于补充、修复MediaWiki各项功能",
+	"ysarchivesfireextinguisher-config-enabled": "是否应用本扩展提供的补丁。",
+	"ysarchivesfireextinguisher-config-disabled": "不应用的补丁。每一项为 getName() 返回的补丁名称，或补丁的类名；按类名禁用的补丁不会被实例化。",
+	"ysarchivesfireextinguisher-config-patches": "在默认启用的补丁之外额外应用的补丁。每一项为实现了 MediaWiki\\Extension\\YsArchivesFireExtinguisher\\Patch 的类名，或该类的一个现成实例。"
+}

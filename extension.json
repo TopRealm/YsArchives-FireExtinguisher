@@ -1,0 +1,49 @@
+{
+	"name": "YsArchivesFireExtinguisher",
+	"namemsg": "ysarchivesfireextinguisher-extensionname",
+	"author": "有兽档案馆",
+	"url": "https://github.com/TopRealm/YsArchives-FireExtinguisher",
+	"descriptionmsg": "ysarchivesfireextinguisher-desc",
+	"license-name": "GPL-2.0-or-later",
+	"type": "other",
+	"requires": {
+		"MediaWiki": ">= 1.47.0",
+		"platform": {
+			"php": ">= 8.3"
+		}
+	},
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\YsArchivesFireExtinguisher\\": "src/"
+	},
+	"ServiceWiringFiles": [
+		"src/ServiceWiring.php"
+	],
+	"HookHandlers": {
+		"main": {
+			"class": "MediaWiki\\Extension\\YsArchivesFireExtinguisher\\Hooks"
+		}
+	},
+	"Hooks": {
+		"MediaWikiServices": "main"
+	},
+	"MessagesDirs": {
+		"YsArchivesFireExtinguisher": [
+			"i18n"
+		]
+	},
+	"config": {
+		"YsArchivesFireExtinguisherEnabled": {
+			"value": true,
+			"descriptionmsg": "ysarchivesfireextinguisher-config-enabled"
+		},
+		"YsArchivesFireExtinguisherDisabledPatches": {
+			"value": [],
+			"descriptionmsg": "ysarchivesfireextinguisher-config-disabled"
+		},
+		"YsArchivesFireExtinguisherPatches": {
+			"value": [],
+			"descriptionmsg": "ysarchivesfireextinguisher-config-patches"
+		}
+	},
+	"manifest_version": 2
+}
